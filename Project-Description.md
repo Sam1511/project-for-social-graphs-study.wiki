@@ -1,4 +1,4 @@
-# Project Description
+# Overview of DTU Course Base
 This project for the Social graphs and Interactins at DTU concerns creating an improved overview for students to use. As a new student at DTU (especially if you are new on the masters) one of the first things you are asked to do is choosing which courses you wish to attend for a semester. There are studieplans in existence but some students might want to have a more customized study plan where they can choose courses they feel are most relevant to themselves.
 
 
