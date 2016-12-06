@@ -1,1 +1,1 @@
-Welcome to the project-for-social-graphs-study wiki!
+Let's make it easy to choose your courses. We have run an analytical process on the course database to help give you, the students at DTU, a better (and visually stimulating) overwiew of what courses are relevant for you. Simultatiously, you will learn some new things about the courses at DTU such as how they are connected, what each department focues on, and much more.
