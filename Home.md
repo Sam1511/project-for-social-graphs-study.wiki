@@ -1,3 +1,3 @@
 Let's make it easy to choose your courses. We have run an analytical process on the course database to help give you, the students at DTU, a better (and visually stimulating) overwiew of what courses are relevant for you. Simultatiously, you will learn some new things about the courses at DTU such as how they are connected, what each department focues on, and much more.
 
-To view the whole analysis including the scripts and outcomes you can view the [explainer notebook in nbviewer](http://nbviewer.jupyter.org/github/Sam1511/project-for-social-graphs-study/blob/master/explainer_notebook-Copy4.ipynb).
+To view the whole analysis including the scripts and outcomes you can view the [explainer notebook in jupyter nbviewer](http://nbviewer.jupyter.org/github/Sam1511/project-for-social-graphs-study/blob/master/explainer_notebook-Copy4.ipynb).
